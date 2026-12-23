@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="it">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Don't Fall</title>
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🚀</text></svg>" />
+  </head>
+  <body data-screen="menu">
+    <div id="app"></div>
+
+    <div class="hud">
+      <div class="track"><div id="peak"></div><div id="marker"></div></div>
+      <div class="altitude">
+        <strong id="height">0</strong> <span>m</span>
+        <p id="best"></p>
+      </div>
+      <div class="run">
+        <div id="timer">0:00.0</div>
+        <p id="stars"></p>
+        <p id="zone"></p>
+      </div>
+      <div id="stamina"><div id="stamina-fill"></div></div>
+      <div id="toast" role="status"></div>
+    </div>
+
+    <section class="screen" id="menu">
+      <div class="panel">
+        <h1>Don't Fall</h1>
+        <p>Sei un astronauta giocattolo. La Luna è fuori dal lucernario, 154 metri più in alto.</p>
+        <div class="choices">
+          <button class="primary" id="play-walk">
+            <b>A piedi</b>
+            <small>Corri, salta, gestisci il fiato</small>
+            <small class="record" id="record-walk"></small>
+          </button>
+          <a class="button" href="/pogo.html">
+            <b>Pogo</b>
+            <small>Più difficile: conta il ritmo</small>
+            <small class="record" id="record-pogo"></small>
+          </a>
+        </div>
+        <p>Nessun checkpoint: se cadi, risali da dove atterri. La scalata si salva da sola.</p>
+        <p class="keys">
+          <kbd>WASD</kbd> o frecce per muoverti · <kbd>Shift</kbd> sprint · <kbd>Spazio</kbd> salto, più lo tieni più sali
+        </p>
+        <p class="keys">Sprint e salti alti consumano fiato, che recuperi a terra. Il rosa segna le scorciatoie.</p>
+        <p class="keys"><kbd>Mouse</kbd> visuale · <kbd>Rotellina</kbd> zoom · <kbd>Esc</kbd> pausa</p>
+      </div>
+    </section>
+
+    <section class="screen" id="pause">
+      <div class="panel">
+        <h2>Pausa</h2>
+        <div class="actions">
+          <button class="primary" id="resume"><b>Continua</b></button>
+          <button class="quiet to-menu">Menu (la scalata resta salvata)</button>
+          <button class="quiet" id="restart">Ricomincia da capo</button>
+        </div>
+      </div>
+    </section>
+
+    <section class="screen" id="win">
+      <div class="panel">
+        <h2>Sei sulla Luna!</h2>
+        <p>Dal tappeto della cameretta fin quassù, senza una rete sotto.</p>
+        <div class="stats">
+          <div><strong id="win-time"></strong>tempo</div>
+          <div><strong id="win-falls"></strong>cadute</div>
+          <div><strong id="win-stars"></strong>stelle</div>
+        </div>
+        <p id="win-record"></p>
+        <div class="actions">
+          <button class="primary" id="again"><b>Rigioca</b></button>
+          <button class="quiet to-menu">Menu</button>
+        </div>
+      </div>
+    </section>
+
+    <script type="module" src="/src/main.ts"></script>
+  </body>
+</html>

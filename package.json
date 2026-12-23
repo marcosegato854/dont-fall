@@ -1,0 +1,23 @@
+{
+  "name": "dont-fall",
+  "version": "1.0.0",
+  "description": "Gioco di arrampicata 3D: dalla cameretta allo spazio",
+  "scripts": {
+    "test": "node --test test/*.test.ts",
+    "dev": "vite --port 5180 --strictPort",
+    "build": "tsc && vite build",
+    "preview": "vite preview"
+  },
+  "type": "module",
+  "dependencies": {
+    "@dimforge/rapier3d-compat": "^0.21.0",
+    "three": "^0.188.0"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.12",
+    "@types/three": "^0.188.0",
+    "typescript": "^7.1.2",
+    "vite": "^8.4.5"
+  },
+  "private": true
+}

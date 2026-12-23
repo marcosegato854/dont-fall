@@ -1,0 +1,32 @@
+@import "../style.css";
+
+#chain { font-size: 28px; font-weight: bold; }
+#hint { position: absolute; top: 26px; left: 28px; max-width: 340px; font-size: 18px; line-height: 1.4; }
+.altitude { left: 28px; }
+
+#timing {
+  position: absolute;
+  bottom: 60px; left: 50%;
+  font-size: 26px;
+  font-weight: bold;
+  transform: translateX(-50%);
+}
+#timing[data-grade="perfect"] { color: #8fe37a; }
+#timing[data-grade="good"] { color: #ffd23f; }
+#timing[data-grade="early"] { color: #ff9b80; }
+
+[data-mode="course"] .gym, [data-mode="gym"] .course { display: none !important; }
+#result { margin-top: 14px; font-size: 20px; font-weight: bold; }
+#result:empty { display: none; }
+.link { padding: 14px 12px; color: var(--ink); }
+
+#play { width: 100%; margin: 20px 0; }
+#sliders { display: grid; gap: 10px; text-align: left; font-size: 15px; }
+#sliders label { display: grid; grid-template-columns: 1fr 150px 48px; gap: 12px; align-items: center; }
+#sliders output { text-align: right; font-variant-numeric: tabular-nums; }
+.tools { display: flex; flex-wrap: wrap; justify-content: center; align-items: center; margin-top: 8px; }
+
+@media (width < 760px) {
+  #hint { top: 110px; right: 28px; max-width: none; text-align: right; font-size: 16px; }
+  #timing { bottom: 156px; }
+}

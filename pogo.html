@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="it">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Don't Fall: pogo</title>
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🚀</text></svg>" />
+  </head>
+  <body data-screen="paused" data-mode="course">
+    <div id="app"></div>
+
+    <div class="hud">
+      <div class="altitude">
+        <strong id="height">0</strong> <span>m</span>
+        <p id="bounce"></p>
+      </div>
+      <div class="run">
+        <div id="chain"></div>
+        <div id="timer"></div>
+        <p id="station"></p>
+        <p class="gym">1-5: stazioni · R: riparti</p>
+      </div>
+      <p id="hint"></p>
+      <p id="timing" role="status"></p>
+    </div>
+
+    <section class="screen" id="pause">
+      <div class="panel">
+        <h2 id="title"></h2>
+        <p class="keys"><kbd>WASD</kbd> direzione · tieni <kbd>Spazio</kbd> per rimbalzare</p>
+        <p class="keys"><kbd>Mouse</kbd> visuale · <kbd>Esc</kbd> pausa<span class="gym"> e cursori · <kbd>1</kbd>-<kbd>5</kbd> stazioni · <kbd>R</kbd> riparti</span></p>
+        <p class="keys">Per salire di più, premi Spazio quando l'anello a terra si chiude e diventa verde.</p>
+        <p id="result"></p>
+        <button class="primary" id="play"><b id="play-label">Gioca</b></button>
+        <div id="sliders" class="gym"></div>
+        <div class="tools gym">
+          <button class="quiet" id="defaults">Valori iniziali</button>
+          <button class="quiet" id="copy">Copia i valori</button>
+        </div>
+        <div class="tools">
+          <a class="link course" href="/pogo.html?palestra">Palestra</a>
+          <a class="link gym" href="/pogo.html">Scalata</a>
+          <a class="link" href="/">Menu</a>
+          <button class="quiet course" id="restart">Ricomincia da capo</button>
+        </div>
+      </div>
+    </section>
+
+    <script type="module" src="/src/pogo/main.ts"></script>
+  </body>
+</html>
